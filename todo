@@ -1,0 +1,104 @@
+Sistem Pengurusan Risiko Kuantum
+
+Sistem Pengurusan Risiko Kuantum adalah sebuah platform yang direka untuk membantu
+organisasi dalam merekod, menilai, dan mengurus risiko-risiko yang berkaitan dengan
+teknologi kuantum. Sistem ini menyediakan alat untuk merekod risiko, menilai impak
+dan kemungkinan risiko, serta merancang langkah-langkah mitigasi untuk mengurangkan
+risiko tersebut.
+
+Skop Projek
+1. Merekodkan risiko-risiko yang berkaitan dengan teknologi kuantum.
+2. Menilai impak dan kemungkinan risiko-risiko tersebut.
+
+Menu
+
+Admin
+
+    Dashboard
+    Pengurusan Risiko
+        Senarai Risiko
+        Laporan Risiko
+    Pengurusan Pengguna
+        Daftar Pengguna
+        Senarai Pengguna
+    Pengurusan Data
+        Kategori Risiko
+        Subkategori Risiko
+        Risiko
+        Kategori Punca Risiko
+        Punca Risiko
+        Pelan Mitigasi
+
+Agensi
+
+    Dashboard
+    Pengurusan Risiko
+        Daftar Risiko
+        Senarai Risiko
+        Laporan Risiko
+    Pengurusan Data
+
+1. Table Pengguna
+    - id (primary key)
+    - nama
+    - email
+    - peranan (admin/agensi)
+
+2. Agensi
+    - nama_agensi
+    - no_tel_agensi
+    - website
+    - nama_pic
+    - notel_pic
+    - emel_pic
+    - sektor_pic
+    - jenis_agensi
+
+3. Aset
+    - id
+    - agensi_id
+    - id_jenis_aset
+    - nama_aset
+
+4. Daftar Risiko
+    - id
+    - agensi_id
+    - aset_id
+    - kategori_id
+    - sub_kategori_risiko_id
+    - risiko_id
+    - kategori_punca_risiko_id
+    - impak
+    - kebarangkalian
+    - skor_risiko
+    - tahap_risiko
+    - kawalan_sediada
+    - pelan_mitigasi
+    - pemilik_risiko
+
+5. Kategori Risiko
+    - id
+    - nama
+
+6. Sub Kategori Risiko
+    - id
+    - kategori_risiko_id
+    - nama
+
+7. Risiko
+    - id
+    - sub_kategori_risiko_id
+    - nama
+
+8. Kategori Punca Risiko
+    - id
+    - nama
+
+9. Punca Risiko
+    - id
+    - kategori_punca_risiko_id
+    - nama
+
+10. Jenis Aset
+    - id
+    - nama
